@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>GameVault</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+    <div class="app-shell">
+
+        <!-- BARRA LATERAL -->
+        <aside class="sidebar">
+
+            <div class="brand">
+                <div class="brand-mark">G</div>
+
+                <div>
+                    <strong>GameVault</strong>
+                    <small>My Game Library</small>
+                </div>
+            </div>
+
+            <nav class="nav-list">
+
+                <a href="#" class="nav-item active">
+                    <span>🏠</span>
+                    Inicio
+                </a>
+
+                <a href="#" class="nav-item">
+                    <span>🎮</span>
+                    Biblioteca
+                </a>
+
+                <a href="#" class="nav-item">
+                    <span>❤️</span>
+                    Favoritos
+                </a>
+
+            </nav>
+
+        </aside>
+
+
+        <!-- CONTENIDO PRINCIPAL -->
+        <main class="dashboard">
+
+            <!-- TOPBAR -->
+            <header class="topbar">
+
+                <div class="search-box">
+                    🔍
+                    <input type="text" placeholder="Buscar videojuegos...">
+                </div>
+
+                <button class="icon-button">
+                    🔔
+                </button>
+
+                <button class="profile-button">
+                    <span>C</span>
+                    <strong>Carlos</strong>
+                </button>
+
+            </header>
+
+
+            <!-- HERO -->
+            <section class="hero-section">
+
+                <div class="hero-content">
+
+                    <span class="eyebrow">
+                        TU BIBLIOTECA
+                    </span>
+
+                    <h1>
+                        GameVault
+                    </h1>
+
+                    <p>
+                        Organiza tus videojuegos favoritos,
+                        descubre nuevos títulos y lleva el control
+                        de tu colección.
+                    </p>
+
+                    <div class="hero-actions">
+
+                        <button class="primary-button">
+                            Explorar juegos
+                        </button>
+
+                        <button class="secondary-button">
+                            Mi biblioteca
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <div class="hero-media">
+
+                    <div class="cover-card cover-main">
+                        <span>RPG</span>
+                        <strong>Elden Ring</strong>
+                    </div>
+
+                    <div class="cover-card cover-side">
+                        <span>Adventure</span>
+                        <strong>Hollow Knight</strong>
+                    </div>
+
+                    <div class="cover-card cover-side alt">
+                        <span>Action</span>
+                        <strong>Cyberpunk</strong>
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- ESTADÍSTICAS -->
+            <section class="stats-grid">
+
+                <article class="stat-card">
+                    <span>Juegos</span>
+                    <strong>24</strong>
+                    <small>En tu biblioteca</small>
+                </article>
+
+                <article class="stat-card">
+                    <span>Completados</span>
+                    <strong>12</strong>
+                    <small>50% de tu colección</small>
+                </article>
+
+                <article class="stat-card">
+                    <span>Favoritos</span>
+                    <strong>7</strong>
+                    <small>Tus juegos preferidos</small>
+                </article>
+
+                <article class="stat-card">
+                    <span>Horas jugadas</span>
+                    <strong>186</strong>
+                    <small>Este año</small>
+                </article>
+
+            </section>
+
+
+            <!-- CONTENIDO -->
+            <div class="content-grid">
+
+                <!-- BIBLIOTECA -->
+                <section class="library-panel">
+
+                    <div class="section-heading">
+
+                        <div>
+                            <span class="panel-label">
+                                COLECCIÓN
+                            </span>
+
+                            <h2>Mis videojuegos</h2>
+                        </div>
+
+                        <div class="filter-tabs">
+
+                            <button class="filter-tab active">
+                                Todos
+                            </button>
+
+                            <button class="filter-tab">
+                                Jugando
+                            </button>
+
+                            <button class="filter-tab">
+                                Completados
+                            </button>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="games-grid">
+
+                        <article class="game-card amber">
+
+                            <div class="game-cover">
+                                <span class="status">
+                                    Jugando
+                                </span>
+
+                                <strong>Red Dead Redemption 2</strong>
+                            </div>
+
+                            <div class="game-info">
+
+                                <h3>Red Dead Redemption 2</h3>
+
+                                <p>
+                                    ⭐ 4.9 · Acción / Aventura
+                                </p>
+
+                                <div class="progress-row">
+
+                                    <span>70%</span>
+
+                                    <div class="progress-track">
+                                        <span style="width: 70%;"></span>
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+                        </article>
+
+
+                        <article class="game-card violet">
+
+                            <div class="game-cover">
+                                <span class="status">
+                                    Completado
+                                </span>
+
+                                <strong>Elden Ring</strong>
+                            </div>
+
+                            <div class="game-info">
+
+                                <h3>Elden Ring</h3>
+
+                                <p>
+                                    ⭐ 4.9 · RPG
+                                </p>
+
+                                <div class="progress-row">
+
+                                    <span>100%</span>
+
+                                    <div class="progress-track">
+                                        <span style="width: 100%;"></span>
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+                        </article>
+
+
+                        <article class="game-card cyan">
+
+                            <div class="game-cover">
+                                <span class="status">
+                                    Jugando
+                                </span>
+
+                                <strong>Cyberpunk 2077</strong>
+                            </div>
+
+                            <div class="game-info">
+
+                                <h3>Cyberpunk 2077</h3>
+
+                                <p>
+                                    ⭐ 4.7 · RPG
+                                </p>
+
+                                <div class="progress-row">
+
+                                    <span>45%</span>
+
+                                    <div class="progress-track">
+                                        <span style="width: 45%;"></span>
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+                        </article>
+
+                    </div>
+
+                </section>
+
+
+                <!-- ACTIVIDAD -->
+                <section class="activity-panel">
+
+                    <div class="section-heading compact">
+
+                        <div>
+                            <span class="panel-label">
+                                ACTIVIDAD
+                            </span>
+
+                            <h2>Reciente</h2>
+                        </div>
+
+                    </div>
+
+
+                    <div class="timeline">
+
+                        <article>
+
+                            <span></span>
+
+                            <div>
+                                <strong>Elden Ring</strong>
+                                <p>
+                                    Marcaste el juego como completado.
+                                </p>
+                            </div>
+
+                        </article>
+
+
+                        <article>
+
+                            <span></span>
+
+                            <div>
+                                <strong>Cyberpunk 2077</strong>
+                                <p>
+                                    Añadiste el juego a tu biblioteca.
+                                </p>
+                            </div>
+
+                        </article>
+
+
+                        <article>
+
+                            <span></span>
+
+                            <div>
+                                <strong>Red Dead Redemption 2</strong>
+                                <p>
+                                    Actualizaste tu progreso al 70%.
+                                </p>
+                            </div>
+
+                        </article>
+
+                    </div>
+
+                </section>
+
+            </div>
+
+        </main>
+
+    </div>
+
+
+    <script src="js/app.js"></script>
+
+</body>
+
+</html>
