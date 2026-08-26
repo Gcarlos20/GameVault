@@ -7,7 +7,7 @@ estadisticas, favoritos y registro de progreso.
 
 Abre este archivo en el navegador:
 
-```text
+`text
 src/Frontend/utils/Dashboard.html
 ```
 
@@ -17,7 +17,7 @@ La interfaz funciona sin servidor y guarda los cambios en `localStorage`.
 
 La API esta en `src/backend` y expone:
 
-```text
+text
 GET    /api/games
 GET    /api/games/{id}
 POST   /api/games
@@ -42,4 +42,5 @@ http://localhost:8080
 ## Datos
 
 El backend usa almacenamiento en memoria con datos iniciales. El frontend usa
-`localStorage`, asi que puede probarse sin depender de la API.
+`localStorage`, asi que puede probarse sin depender de la API PROYECTO
+impulsado por la IA aplicado a conocimientos base.
