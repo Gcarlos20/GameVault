@@ -4,371 +4,191 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
     <title>GameVault</title>
-
     <link rel="stylesheet" href="../css/style.css">
 </head>
 
 <body>
-
     <div class="app-shell">
-
-        <!-- BARRA LATERAL -->
-        <aside class="sidebar">
-
+        <aside class="sidebar" id="sidebar">
             <div class="brand">
                 <div class="brand-mark">G</div>
-
                 <div>
                     <strong>GameVault</strong>
-                    <small>My Game Library</small>
+                    <small>Mi biblioteca gamer</small>
                 </div>
             </div>
 
-            <nav class="nav-list">
-
-                <a href="#" class="nav-item active">
-                    <span>🏠</span>
-                    Inicio
-                </a>
-
-                <a href="#" class="nav-item">
-                    <span>🎮</span>
-                    Biblioteca
-                </a>
-
-                <a href="#" class="nav-item">
-                    <span>❤️</span>
-                    Favoritos
-                </a>
-
+            <nav class="nav-list" aria-label="Secciones">
+                <a href="#inicio" class="nav-item active"><span>⌂</span>Inicio</a>
+                <a href="#biblioteca" class="nav-item"><span>▣</span>Biblioteca</a>
+                <a href="#favoritos" class="nav-item"><span>♡</span>Favoritos</a>
             </nav>
 
+            <div class="sidebar-panel">
+                <span class="panel-label">PROGRESO MEDIO</span>
+                <strong id="sideProgress">0%</strong>
+                <small>Actualizado con tu colección.</small>
+            </div>
         </aside>
 
-
-        <!-- CONTENIDO PRINCIPAL -->
-        <main class="dashboard">
-
-            <!-- TOPBAR -->
+        <main class="dashboard" id="inicio">
             <header class="topbar">
+                <button class="icon-button menu-button" id="menuButton" aria-label="Abrir menu">☰</button>
 
-                <div class="search-box">
-                    🔍
-                    <input type="text" placeholder="Buscar videojuegos...">
-                </div>
+                <label class="search-box" aria-label="Buscar videojuegos">
+                    <span>⌕</span>
+                    <input type="search" id="searchInput" placeholder="Buscar videojuegos...">
+                </label>
 
-                <button class="icon-button">
-                    🔔
-                </button>
+                <button class="icon-button" id="resetButton" aria-label="Restaurar datos">↺</button>
 
-                <button class="profile-button">
+                <button class="profile-button" type="button">
                     <span>C</span>
                     <strong>Carlos</strong>
                 </button>
-
             </header>
 
-
-            <!-- HERO -->
             <section class="hero-section">
-
                 <div class="hero-content">
-
-                    <span class="eyebrow">
-                        TU BIBLIOTECA
-                    </span>
-
-                    <h1>
-                        GameVault
-                    </h1>
-
-                    <p>
-                        Organiza tus videojuegos favoritos,
-                        descubre nuevos títulos y lleva el control
-                        de tu colección.
-                    </p>
+                    <span class="eyebrow">TU BIBLIOTECA</span>
+                    <h1>GameVault</h1>
+                    <p>Organiza tus videojuegos, registra tu avance y encuentra rapido que seguir jugando.</p>
 
                     <div class="hero-actions">
-
-                        <button class="primary-button">
-                            Explorar juegos
-                        </button>
-
-                        <button class="secondary-button">
-                            Mi biblioteca
-                        </button>
-
+                        <button class="primary-button" id="addGameButton">Agregar juego</button>
+                        <button class="secondary-button" id="showPlayingButton">Ver pendientes</button>
                     </div>
-
                 </div>
 
-
-                <div class="hero-media">
-
+                <div class="hero-media" aria-label="Juegos destacados">
                     <div class="cover-card cover-main">
                         <span>RPG</span>
                         <strong>Elden Ring</strong>
                     </div>
-
                     <div class="cover-card cover-side">
                         <span>Adventure</span>
                         <strong>Hollow Knight</strong>
                     </div>
-
                     <div class="cover-card cover-side alt">
                         <span>Action</span>
-                        <strong>Cyberpunk</strong>
+                        <strong>Cyberpunk 2077</strong>
                     </div>
-
                 </div>
-
             </section>
 
-
-            <!-- ESTADÍSTICAS -->
-            <section class="stats-grid">
-
+            <section class="stats-grid" aria-label="Resumen">
                 <article class="stat-card">
                     <span>Juegos</span>
-                    <strong>24</strong>
+                    <strong id="gamesCount">0</strong>
                     <small>En tu biblioteca</small>
                 </article>
-
                 <article class="stat-card">
                     <span>Completados</span>
-                    <strong>12</strong>
-                    <small>50% de tu colección</small>
+                    <strong id="completedCount">0</strong>
+                    <small id="completedText">0% de tu colección</small>
                 </article>
-
                 <article class="stat-card">
                     <span>Favoritos</span>
-                    <strong>7</strong>
+                    <strong id="favoritesCount">0</strong>
                     <small>Tus juegos preferidos</small>
                 </article>
-
                 <article class="stat-card">
-                    <span>Horas jugadas</span>
-                    <strong>186</strong>
-                    <small>Este año</small>
+                    <span>Progreso medio</span>
+                    <strong id="averageProgress">0%</strong>
+                    <small>Entre todos tus juegos</small>
                 </article>
-
             </section>
 
-
-            <!-- CONTENIDO -->
             <div class="content-grid">
-
-                <!-- BIBLIOTECA -->
-                <section class="library-panel">
-
+                <section class="library-panel" id="biblioteca">
                     <div class="section-heading">
-
                         <div>
-                            <span class="panel-label">
-                                COLECCIÓN
-                            </span>
-
+                            <span class="panel-label">COLECCION</span>
                             <h2>Mis videojuegos</h2>
                         </div>
 
-                        <div class="filter-tabs">
-
-                            <button class="filter-tab active">
-                                Todos
-                            </button>
-
-                            <button class="filter-tab">
-                                Jugando
-                            </button>
-
-                            <button class="filter-tab">
-                                Completados
-                            </button>
-
+                        <div class="filter-tabs" aria-label="Filtros">
+                            <button class="filter-tab active" data-filter="all">Todos</button>
+                            <button class="filter-tab" data-filter="PLAYING">Jugando</button>
+                            <button class="filter-tab" data-filter="COMPLETED">Completados</button>
+                            <button class="filter-tab" data-filter="BACKLOG">Pendientes</button>
                         </div>
-
                     </div>
 
-
-                    <div class="games-grid">
-
-                        <article class="game-card amber">
-
-                            <div class="game-cover">
-                                <span class="status">
-                                    Jugando
-                                </span>
-
-                                <strong>Red Dead Redemption 2</strong>
-                            </div>
-
-                            <div class="game-info">
-
-                                <h3>Red Dead Redemption 2</h3>
-
-                                <p>
-                                    ⭐ 4.9 · Acción / Aventura
-                                </p>
-
-                                <div class="progress-row">
-
-                                    <span>70%</span>
-
-                                    <div class="progress-track">
-                                        <span style="width: 70%;"></span>
-                                    </div>
-
-                                </div>
-
-                            </div>
-
-                        </article>
-
-
-                        <article class="game-card violet">
-
-                            <div class="game-cover">
-                                <span class="status">
-                                    Completado
-                                </span>
-
-                                <strong>Elden Ring</strong>
-                            </div>
-
-                            <div class="game-info">
-
-                                <h3>Elden Ring</h3>
-
-                                <p>
-                                    ⭐ 4.9 · RPG
-                                </p>
-
-                                <div class="progress-row">
-
-                                    <span>100%</span>
-
-                                    <div class="progress-track">
-                                        <span style="width: 100%;"></span>
-                                    </div>
-
-                                </div>
-
-                            </div>
-
-                        </article>
-
-
-                        <article class="game-card cyan">
-
-                            <div class="game-cover">
-                                <span class="status">
-                                    Jugando
-                                </span>
-
-                                <strong>Cyberpunk 2077</strong>
-                            </div>
-
-                            <div class="game-info">
-
-                                <h3>Cyberpunk 2077</h3>
-
-                                <p>
-                                    ⭐ 4.7 · RPG
-                                </p>
-
-                                <div class="progress-row">
-
-                                    <span>45%</span>
-
-                                    <div class="progress-track">
-                                        <span style="width: 45%;"></span>
-                                    </div>
-
-                                </div>
-
-                            </div>
-
-                        </article>
-
-                    </div>
-
+                    <div class="games-grid" id="gamesGrid"></div>
                 </section>
 
-
-                <!-- ACTIVIDAD -->
-                <section class="activity-panel">
-
+                <section class="activity-panel" id="favoritos">
                     <div class="section-heading compact">
-
                         <div>
-                            <span class="panel-label">
-                                ACTIVIDAD
-                            </span>
-
+                            <span class="panel-label">ACTIVIDAD</span>
                             <h2>Reciente</h2>
                         </div>
-
                     </div>
 
-
-                    <div class="timeline">
-
-                        <article>
-
-                            <span></span>
-
-                            <div>
-                                <strong>Elden Ring</strong>
-                                <p>
-                                    Marcaste el juego como completado.
-                                </p>
-                            </div>
-
-                        </article>
-
-
-                        <article>
-
-                            <span></span>
-
-                            <div>
-                                <strong>Cyberpunk 2077</strong>
-                                <p>
-                                    Añadiste el juego a tu biblioteca.
-                                </p>
-                            </div>
-
-                        </article>
-
-
-                        <article>
-
-                            <span></span>
-
-                            <div>
-                                <strong>Red Dead Redemption 2</strong>
-                                <p>
-                                    Actualizaste tu progreso al 70%.
-                                </p>
-                            </div>
-
-                        </article>
-
-                    </div>
-
+                    <div class="timeline" id="timeline"></div>
                 </section>
-
             </div>
-
         </main>
-
     </div>
 
+    <dialog class="game-dialog" id="gameDialog">
+        <form class="game-form" id="gameForm" method="dialog">
+            <div class="section-heading">
+                <div>
+                    <span class="panel-label">JUEGO</span>
+                    <h2 id="dialogTitle">Agregar juego</h2>
+                </div>
+                <button class="icon-button" id="closeDialogButton" type="button" aria-label="Cerrar">×</button>
+            </div>
 
-    <script src="js/app.js"></script>
+            <input type="hidden" id="gameId">
 
+            <label>
+                Titulo
+                <input id="titleInput" required maxlength="80" autocomplete="off">
+            </label>
+
+            <label>
+                Genero
+                <input id="genreInput" required maxlength="40" autocomplete="off">
+            </label>
+
+            <div class="form-row">
+                <label>
+                    Calificacion
+                    <input id="ratingInput" type="number" required min="0" max="5" step="0.1">
+                </label>
+
+                <label>
+                    Progreso
+                    <input id="progressInput" type="number" required min="0" max="100">
+                </label>
+            </div>
+
+            <label>
+                Estado
+                <select id="statusInput">
+                    <option value="PLAYING">Jugando</option>
+                    <option value="COMPLETED">Completado</option>
+                    <option value="BACKLOG">Pendiente</option>
+                </select>
+            </label>
+
+            <label class="checkbox-row">
+                <input id="favoriteInput" type="checkbox">
+                Favorito
+            </label>
+
+            <div class="form-actions">
+                <button class="secondary-button" id="cancelDialogButton" type="button">Cancelar</button>
+                <button class="primary-button" id="saveGameButton" type="submit">Guardar</button>
+            </div>
+        </form>
+    </dialog>
+
+    <script src="../js/app.js"></script>
 </body>
 
 </html>
